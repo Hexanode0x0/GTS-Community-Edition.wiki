@@ -1,0 +1,26 @@
+# Prelude
+Vortex has a good amount of foot-guns, this will document any that are encountered with CE.
+While this is specific to addons, non-addon issues may be listed as well.
+# File Conflicts
+A common issue with a lot of collections is that they generate conflicts with base GTS. This occurs because Vortex cannot ship rules for mods that are not in a collection.
+
+There are 3 ways of getting around the issue.
+## Dependency Injection
+Ship both sides of the conflict. This is the most reliable, but it requires a lot of effort over time and active maintenance. This way will often lock the addon to a specific GTS version, and installing on an incorrect version will result in a lot of issues. In CE, this is called Dependency Injection. 
+
+Due to the relatively high maintenance burden, this option is discouraged.
+
+## Using Optional Mods
+Add the conflicting base GTS files as optional mods. This is theoretically the best way, as Vortex will resolve rules properly and default to a conflict in case the mod has updated, but in practice it falls short. CE, like GTS, uses optional mods for AE Upgrade support and cannot use this method. Also any users erroneously installing the optional mods will cause issues.
+
+There may also be issues on a GTS update where the old mods stick and cause conflicts. The best way to for users to update GTS with a collection that uses this method, is to uninstall it, update GTS, then install it again.
+
+## Resolving Manually
+On your collection page, add a list of all conflicts your addon causes, and how they should be resolved. This way requires the least maintenance and can make your addon last a while between updates. The downside is that the installation becomes a bit more involved on the user's part.
+
+If you wish to see what conflicts your addon causes, clear all mod rules, apply GTS rules, apply your addon's rules, and you should be left with conflicts between GTS and your addon. This is what users will have to resolve on their own.
+
+This is the preferred way of handling conflicts, as it's dramatically less likely that a GTS update will break it, unlike the two solutions above.
+
+## Hybrid
+Probably the best way for most collection is to do a mix of Dependency Injection and manual resolution. Certain mods in GTS extremely unlikely to update, and therefore are prime candidates for Injection. Any mods that are often updates, like GTS - Specific Patches or similar, are better left with manual resolution instructions.
