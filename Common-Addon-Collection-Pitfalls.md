@@ -1,7 +1,7 @@
 # Prelude
 There's quite a few traps that you may encounter while making an addon collection. From Vortex, though Skyrim itself, to the average user's poor reading skills.
 
-This list is not exhaustive and non-addon issues may be describes as well.
+This list is not exhaustive and non-addon issues may be described as well.
 
 If you have any experience with collection foot-guns, feel free to contribute.
 # File Conflicts
@@ -39,7 +39,7 @@ Vortex allows you to set 3 different version settings for mods. 'Prefer Exact', 
 Before exporting your collection, CTRL + A and set all mod versions to Exact Only.
 
 # Mod Configuration Menu
-If you wish to adjust settings in the MCM, you should use the MCM Recorder. GTS has a recording and adding one is simple. If your recording runs after GTS', it will override any GTS settings (I think the order is alphabetical?).
+If you wish to adjust settings in the MCM, you should use the MCM Recorder. GTS has a recording and adding one is simple. If your recording runs after GTS', it will override any GTS settings. The order in which recordings run is alphabetical, so if yours is running before GTS', add a 'z' at the start of it's name.
 
 Sometimes, while creating a recording, the Recorder will complain about an unknown option. This means the menu is generated with MCM Helper and you should adjust the mod's ini file instead.
 
