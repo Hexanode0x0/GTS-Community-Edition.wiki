@@ -23,4 +23,14 @@ If you wish to see what conflicts your addon causes, clear all mod rules, apply 
 This is the preferred way of handling conflicts, as it's dramatically less likely that a GTS update will break it, unlike the two solutions above.
 
 ## Hybrid
-Probably the best way for most collection is to do a mix of Dependency Injection and manual resolution. Certain mods in GTS extremely unlikely to update, and therefore are prime candidates for Injection. Any mods that are often updates, like GTS - Specific Patches or similar, are better left with manual resolution instructions.
+Probably the best way for most collection is to do a mix of Dependency Injection and manual resolution. Certain mods in GTS extremely unlikely to update, and therefore are prime candidates for Injection. Any mods that are often update, like GTS - Specific Patches or similar, are better left with manual resolution instructions.
+
+# Plugin Conflicts
+By 'plugin conflicts' I mean any of your mods conflicting with GTS ones by overriding the same record in a plugin. Typically, this is resolved via plugin rules or groups. However, this has the same problem as files, rules cannot be created for plugins that are not in a collection. On top of that, rules or plugin groups can be quite unreliable, therefore the best way to resolve these conflicts is by forwarding select records in a custom patch.
+
+This requires fairly basic understanding of xEdit and is a good way to learn it. Any time you're adding a plugin, inspect it for conflicts with GTS, and add any conflicting records to your custom patch. Make sure to add any plugins participating in the conflict as masters of the patch, so that it will always load after all of them.
+
+# Mod Versioning
+Vortex allows you to set 3 different version settings for mods. 'Prefer Exact', which is the default, 'Newest' and 'Exact Only'. While Prefer Exact sounds fine, in practice it behaves like Newest 90% of the time. Newest will often cause mods to not be installed correctly if their FOMOD changes, and can download versions which are not compatible with your addon.
+
+Before exporting your collection, CTRL + A and set all mod versions to Exact Only.
