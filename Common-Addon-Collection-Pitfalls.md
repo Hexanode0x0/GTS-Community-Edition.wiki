@@ -45,6 +45,8 @@ Sometimes, while creating a recording, the Recorder will complain about an unkno
 
 The MCM has a limit of 128 menus, but the limit can be increased with Menu Maid 2. However, Menu Maid 2 is not compatible with MCM Recorder. If you wish to use both, Menu Maid 2 has to be initially disabled and can only be enabled after all MCM recordings are ran.
 
+There's also the MCM super SEEDED mod, which extends the limit and has an MCM Recorder patch.
+
 I currently do not know how the recently released SkyUI 6 affects any of this.
 # Modifying GTS Plugins
 Changing any GTS-specific plugins (such as GTS Patches - Quests.esp) is generally a very bad idea. Note that this refers to modifying or replacing the plugin file, not making a patch. This can cause all kinds of issues, silent corruption or untraceable CTDs if GTS updates the plugin.
