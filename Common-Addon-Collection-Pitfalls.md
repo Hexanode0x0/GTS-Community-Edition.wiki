@@ -1,6 +1,9 @@
 # Prelude
-Vortex has a good amount of foot-guns, this will document any that are encountered with CE.
-While this is specific to addons, non-addon issues may be listed as well.
+There's quite a few traps that you may encounter while making an addon collection. From Vortex, though Skyrim itself, to the average user's poor reading skills.
+
+This list is not exhaustive and non-addon issues may be describes as well.
+
+If you have any experience with collection foot-guns, feel free to contribute.
 # File Conflicts
 A common issue with a lot of collections is that they generate conflicts with base GTS. This occurs because Vortex cannot ship rules for mods that are not in a collection.
 
@@ -34,3 +37,12 @@ This requires fairly basic understanding of xEdit and is a good way to learn it.
 Vortex allows you to set 3 different version settings for mods. 'Prefer Exact', which is the default, 'Newest' and 'Exact Only'. While Prefer Exact sounds fine, in practice it behaves like Newest 90% of the time. Newest will often cause mods to not be installed correctly if their FOMOD changes, and can download versions which are not compatible with your addon.
 
 Before exporting your collection, CTRL + A and set all mod versions to Exact Only.
+
+# Mod Configuration Menu
+If you wish to adjust settings in the MCM, you should use the MCM Recorder. GTS has a recording and adding one is simple. If your recording runs after GTS', it will override any GTS settings (I think the order is alphabetical?).
+
+Sometimes, while creating a recording, the Recorder will complain about an unknown option. This means the menu is generated with MCM Helper and you should adjust the mod's ini file instead.
+
+The MCM has a limit of 128 menus, but the limit can be increased with Menu Maid 2. However, Menu Maid 2 is not compatible with MCM Recorder. If you wish to use both, Menu Maid 2 has to be initially disabled and can only be enabled after all MCM recordings are ran.
+
+I currently do not know how the recently released SkyUI 6 affects any of this.
