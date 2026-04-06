@@ -52,3 +52,7 @@ I currently do not know how the recently released SkyUI 6 affects any of this.
 Changing any GTS-specific plugins (such as GTS Patches - Quests.esp) is generally a very bad idea. Note that this refers to modifying or replacing the plugin file, not making a patch. This can cause all kinds of issues, silent corruption or untraceable CTDs if GTS updates the plugin.
 
 Stubbing plugins, i.e. replacing them with an empty one, is safe if no other plugin depends on the stubbed plugin. If the plugin is safe to remove, it's safe to stub. Stubbing a plugin generally requires a new save file.
+# Naming
+You should avoid special characters that are disallowed in file names on Windows, such as `:`, `?`, `"`
+
+While Vortex should strip away these characters before making any files with your addon's name, it can fail to do that.
