@@ -3,7 +3,7 @@ There's quite a few traps that you may encounter while making an addon collectio
 
 This list is not exhaustive and non-addon issues may be described as well.
 
-If you have any experience with collection foot-guns, feel free to contribute.
+If you have any experience with collection foot-guns not mentioned here, feel free to open an issue.
 # File Conflicts
 A common issue with a lot of collections is that they generate conflicts with base GTS. This occurs because Vortex cannot ship rules for mods that are not in a collection.
 
