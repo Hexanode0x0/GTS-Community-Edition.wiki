@@ -34,9 +34,11 @@ By 'plugin conflicts' I mean any of your mods conflicting with GTS ones by overr
 This requires fairly basic understanding of xEdit and is a good way to learn it. Any time you're adding a plugin, inspect it for conflicts with GTS, and add any conflicting records to your custom patch. Make sure to add any plugins participating in the conflict as masters of the patch, so that it will always load after all of them.
 
 # Mod Versioning
-Vortex allows you to set 3 different version settings for mods. 'Prefer Exact', which is the default, 'Newest' and 'Exact Only'. While Prefer Exact sounds fine, in practice it behaves like Newest 90% of the time. Newest will often cause mods to not be installed correctly if their FOMOD changes, and can download versions which are not compatible with your addon.
+Vortex allows you to set 3 different version settings for mods. 'Prefer Exact', 'Newest' and 'Exact Only'. You should only ever use Exact Only, in newer versions of Vortex, it is the default. If you're on an older version , you'll need to change it from Prefer Exact to Exact Only.
 
-Before exporting your collection, CTRL + A and set all mod versions to Exact Only.
+Prefer Exact and Newest can break if those mods get updated, especially if their FOMOD installer changes. Prefer Exact behaves like Newest 90% of the time. It's intended for small collections where mod updates are unlikely to break things. Newest is intended for mods that do not have any compatibility issues or ones you control yourself.
+
+Before exporting your collection, CTRL + A and set all mod versions to Exact Only, just to be sure.
 
 # Mod Configuration Menu
 If you wish to adjust settings in the MCM, you should use the MCM Recorder. GTS has a recording and adding one is simple. If your recording runs after GTS', it will override any GTS settings. The order in which recordings run is alphabetical, so if yours is running before GTS', add a 'z' at the start of it's name.
