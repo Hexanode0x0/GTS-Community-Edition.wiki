@@ -9,6 +9,8 @@ The cgid files are named according to the worldspace and cell they're in, `{worl
 
 To easily find the coordinates of the cell you're in, open the console, hit Tab to switch to the cell view, and there you will find the cell coordinates. If you want an easy way to see cell borders, the [Debug Menu](https://www.nexusmods.com/skyrimspecialedition/mods/136456) mod has an option to display them.
 
+CE only makes use of partial generation, and all the cells that have their grass changed are listed [here.](https://github.com/Hexanode0x0/GTS-Community-Edition/wiki/Cells-With-New-Grass)
+
 # Seasons
 
 NGIO does not support [Seasons Of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/62861), which is what GTS uses for seasonal changes. Grass Cache Helper NG is what implements the seasonal functionality. If the cell doesn't have seasonal grass, the standard cgid file will be used.
