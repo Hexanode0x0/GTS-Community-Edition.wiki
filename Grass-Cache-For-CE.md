@@ -51,4 +51,4 @@ CE does not make use of full grass generation, only partial. Unless you're makin
 
 To massively speed up generation, you can fill in the Only-pregenerate-world-spaces setting with the worldspaces that need the grass. The 'List worldspaces with grass' xEdit script, which can be found on Nexus, will give you the needed string for this setting.
 
-To start full generation, create an empty file named 'PrecacheGrass.txt' in the folder where SkyrimSE.exe is. This will tell NGIO to generate all grass. Unlike single cell, this is all automatic. However, the game will crash during generation, this is entirely expected. Simply start Skyrim again and NGIO will resume where it left off.
+To start full generation, create an empty file named 'PrecacheGrass.txt' in the folder where SkyrimSE.exe is. This will tell NGIO to generate all grass when you next start Skyrim. Unlike single cell, this is all automatic. However, the game will crash during generation, this is entirely expected. Simply start Skyrim again and NGIO will resume where it left off.
