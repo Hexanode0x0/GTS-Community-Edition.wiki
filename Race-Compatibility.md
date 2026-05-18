@@ -14,8 +14,11 @@ This does not mean that all custom races are fully compatible, each will still n
 
 # Patching Notes
 Proxy races should be defined per RCS.
+
 Custom races should conform to [Aetherius](https://www.nexusmods.com/skyrimspecialedition/mods/26686), which is GTS' race overhaul.
+
 Any custom race should be assigned the right skeleton, probably of their closest proxy. This is from [FK's Diverse Racial Skeletons.](https://www.nexusmods.com/skyrimspecialedition/mods/38563)
+
 Snow Elves that use the vanilla race need to have the playable flag added, as it's removed by GTS' Synthesis patch.
 
 Elvish races should be added to the DRBL_ElfRaceList formlist to receive an Elf lich model.
