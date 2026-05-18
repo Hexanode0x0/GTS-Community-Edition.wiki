@@ -19,9 +19,13 @@ Any custom race should be assigned the right skeleton, probably of their closest
 Snow Elves that use the vanilla race need to have the playable flag added, as it's removed by GTS' Synthesis patch.
 
 Elvish races should be added to the DRBL_ElfRaceList formlist to receive an Elf lich model.
+
 Orcish races should be added to the DRBL_OrcRaceList formlist to receive an Orc lich model.
+
 Khajiiti races should be added to the DRBL_KhajiitRaceList formlist to receive a Khajiit lich model.
+
 Argonian should be added to the DRBL_ArgonianRaceList formlist to receive an Argonian lich model.
+
 Do not add your race to any of these formlists to have it appear human.
 
 Note that this is about skeletons and bone structure. A half-khajiit should receive an Elven or Human appearance.
