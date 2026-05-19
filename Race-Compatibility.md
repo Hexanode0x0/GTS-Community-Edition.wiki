@@ -12,6 +12,8 @@ This does not mean that all custom races are fully compatible, each will still n
 
 ### **DO NOT USE THE ORIGINAL RACE COMPATIBILITY MOD. ONLY USE RCS.**
 
+If you need RaceCompatibility.esm, use the one from RCS' patch hub. Do not install any other patch, CE covers the scripts.
+
 # Patching Notes
 Proxy races should be defined per RCS.
 
