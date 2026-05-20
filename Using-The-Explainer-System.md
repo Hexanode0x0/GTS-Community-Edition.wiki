@@ -17,7 +17,7 @@ The explainer you sent will be shown to the player under the following condition
 * The player is not in combat
 * The player is not using furniture or in furniture animation
 
-If any of these are are false, the explainer will be queued. If any of these become true while an explainer prompt is being shown, the prompt will be hidden until it's okay to show it again.
+If any of these are are false, the explainer will be queued. If any of these become false while an explainer prompt is being shown, the prompt will be hidden until it's okay to show it again.
 
 When multiple explainers want to show themselves at the same time, they will be queued. The queue has 50 spaces, and if it's full, no new explainers will be added and a warning notification will be shown.
 
@@ -78,7 +78,6 @@ Event OnItemCrafted(ObjectReference crafter, Location craftingLocation, Form cra
         {Your Explainer Code Here}
     endif
 EndEvent
-
 ```
 ## Check If It's Already Been Sent
 You can keep a simple boolean to remember if you sent an explainer.
@@ -159,14 +158,14 @@ Function ShowExplainer(Message[] explainerArray)
     bool exit = false
     int currentPage = 0
     while !exit
-	int selected = explainerArray[currentPage].Show()
-	if selected == 0
-	    currentPage = currentPage - 1
-	elseif selected == 1
-	    exit = true
-	elseif selected == 2
-	    currentPage = currentPage + 1
-	endif
+        int selected = explainerArray[currentPage].Show()
+        if selected == 0
+            currentPage = currentPage - 1
+        elseif selected == 1
+            exit = true
+        elseif selected == 2
+            currentPage = currentPage + 1
+        endif
     endWhile
 EndFunction
 ```
