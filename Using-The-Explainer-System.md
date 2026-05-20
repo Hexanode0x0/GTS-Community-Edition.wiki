@@ -178,6 +178,8 @@ IF you have a single message, both 'Previous' and 'Next' should have the impossi
 
 ## Putting It All Together
 Our final script, with all the events and checks, (and some bonus stuff) should look something like this:
+
+(You might find this easier to read when you copy it into some text editor.)
 ```
 Scriptname ExampleExplainer Extends ReferenceAlias
 
@@ -241,4 +243,4 @@ Function ShowExplainer(Message[] explainerArray) ; <- Helper function.
 EndFunction
 ```
 
-And that's it.
+And that's it. You compile the script, fill all properties, and it should work.
