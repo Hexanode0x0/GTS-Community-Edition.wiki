@@ -5,7 +5,7 @@ Any logic can be part of your mod, without requiring CE. If CE is not there, the
 # How It Works
 The code for this is located in CE_Explainer_Controller.psc in the main patch, and in CE_Explainer_Watcher.psc, also in the main patch. Feel free to reference or copy parts of it.
 
-When you want to show an explainer, you need to send the 'CE_Explainer' [modevent](https://ck.uesp.net/wiki/ModEvent_Script). The modevent needs to have a single string as it's payload, this string will identify your explainer and also be shown to the user. If you send the string "Killing Draugr", then that will be what the player sees.
+When you want to show an explainer, you need to send the 'CE_Explainer' [modevent](https://ck.uesp.net/wiki/ModEvent_Script). The modevent needs to have a single string as it's payload, this string will identify your explainer and also be shown to the user. If you send the string "Special Sword", then that will be what the player sees.
 
 Once you send an explainer, you'll receive a 'CE_Explainer_Callback' modevent with two parameters, a string and a bool. The string will be the same as what you sent, so make sure to check it, otherwise your code will trigger on explainers that are not yours. The bool is true if the player has accepted the event, and false if it timed out.
 
@@ -15,7 +15,7 @@ The explainer you sent will be shown to the player under the following condition
 * Looking controls are enabled
 * The game is not in menu mode
 * The player is not in combat
-* The player is not using furniture or in an animation
+* The player is not using furniture or in furniture animation
 
 If any of these are are false, the explainer will be queued. If any of these become true while an explainer prompt is being shown, the prompt will be hidden until it's okay to show it again.
 
@@ -24,8 +24,8 @@ When multiple explainers want to show themselves at the same time, they will be 
 # How To Add Your Own
 Your code should do the following:
 1. Listen for an event that will trigger the explainer
-2. (Optional) Check the CE_BlockExplainers global value
-3. Check if your explainer has already been sent, assuming you want to send it just once
+2. Check the CE_BlockExplainers global value
+3. Check if your explainer has already been sent
 4. Check if the event is what you want
 5. Send the explainer modevent
 6. Listen for a callback
@@ -36,9 +36,11 @@ Your code should do the following:
 Let's now create a few snippets that do all those steps by themselves, and assemble them into a full explainer script. It will listen for when the player crafts a special sword, and send an explainer for it.
 
 ## Listening for events
-Typically, you'll want to have a quest with a player alias, then attach a script to that alias. This will enable you to listen for most events the game has. This is where you should put most of your logic, but you don't necessarily have to.
+Typically, you'll want to have a quest with a player alias, then attach a [script to that alias](https://ck.uesp.net/wiki/ReferenceAlias_Script). This will enable you to listen for most events the game has. This is where you should put most of your logic, but you don't necessarily have to.
 
-If you want to check engine conditions, you can give the alias spells with conditioned magic effects, then use `OnEffectStart` to talk with your alias script or send explainers when the conditions pass.
+If you want to check engine conditions, you can give the alias spells with conditioned magic effects, then use [`OnEffectStart`](https://ck.uesp.net/wiki/ActiveMagicEffect_Script) to talk with your alias script or send explainers when the conditions pass.
+
+While the game does provide a good amount of events you can listen to, PO3's [Papyrus Extender](https://github.com/powerof3/PapyrusExtenderSSE/wiki) has a lot of very useful events.
 
 An example of listening for a Papyrus Extender event:
 ```
@@ -168,9 +170,9 @@ Function ShowExplainer(Message[] explainerArray)
     endWhile
 EndFunction
 ```
-This ShowExplainer helper function has a few assumptions. Your boxes have exactly 3 buttons, 'Previous', 'Exit', 'Next', in that order.
+This `ShowExplainer` helper function has a few assumptions. Your boxes have exactly 3 buttons, 'Previous', 'Exit', 'Next', in that order.
 
-The first message should have an impossible condition on it's 'Previous' button, since there is nothing before it. CE uses GetWantBlocking == 20.
+The first message should have an impossible condition on it's 'Previous' button, since there is nothing before it. CE uses `GetWantBlocking == 20`.
 
 Same with the last message, except the impossible condition should be on the 'Next' button, since there is nothing after it.
 
