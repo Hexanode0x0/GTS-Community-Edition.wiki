@@ -53,7 +53,20 @@ Event OnItemCrafted(ObjectReference crafter, Location craftingLocation, Form cra
 EndEvent
 ```
 ## Checking The Global
-You can use the global as a standard property, however that will introduce a hard CE requirement. This global is set to 1 if explainer should **not** appear. If you want to still check it, but not have that hard dependency, you can do the following:
+You can use the global as a standard property, however that will introduce a hard CE requirement. This global is set to 1 if explainer should **not** appear.
+
+```
+GlobalVariable Property CE_BlockExplainers Auto
+
+Event OnItemCrafted(ObjectReference crafter, Location craftingLocation, Form craftedItem)
+    if CE_BlockExplainers.GetValue() == 0
+        {Your Explainer Code Here}
+    endif
+EndEvent
+```
+
+If you want to still check it, but not have that hard dependency, you can do the following:
+
 ```
 GlobalVariable CE_BlockExplainers
 
