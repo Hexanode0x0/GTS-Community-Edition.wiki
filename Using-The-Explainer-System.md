@@ -1,7 +1,7 @@
 # General
 The explainer system is fairly robust and easy to integrate with. You only need fairy basic scripting knowledge to send and display them. CE handles a lot of the hard logic and checks. The only thing you are responsible for is sending and receiving your explainer.
 
-Any logic can be part of your mod, without requiring CE. If CE is not there, the explainer callback will simply never arrive. You just need to make sure that your code handles that case properly, which itself is not hard.
+This logic can be a part of your mod without strictly requiring CE. If CE is not there, the explainer callback will simply never arrive. You just need to make sure that your code handles that case properly, which itself is not hard.
 # How It Works
 The code for this is located in CE_Explainer_Controller.psc in the main patch, and in CE_Explainer_Watcher.psc, also in the main patch. Feel free to reference or copy parts of it.
 
