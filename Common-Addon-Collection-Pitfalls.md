@@ -28,6 +28,21 @@ This is the preferred way of handling conflicts, as it's dramatically less likel
 ## Hybrid
 Probably the best way for most collection is to do a mix of Dependency Injection and manual resolution. Certain mods in GTS extremely unlikely to update, and therefore are prime candidates for Injection. Any mods that are often update, like GTS - Specific Patches or similar, are better left with manual resolution instructions.
 
+# Bad Plugin Groups
+Certain addons contain a set of tangled up plugin groups which often cause issues and cycles. To check if you're affected, go into the plugins tab and click manage groups on the toolbar. The groups should go in a straight line, like so:
+<img width="914" height="467" alt="Clean Plugins" src="https://github.com/user-attachments/assets/85cb4859-1d3f-4e59-bdc0-7dd16ec2f324"/>
+If your plugins do not look like this, then you need to clean them.
+
+To clean up your plugin groups do the following:
+1. Disable all addons in the mods tab
+2. Open the plugin group management
+3. Right-click the empty space and select reset
+4. Follow this on the GTS wiki to order GTS' plugins properly https://gatetosovngarde.wiki.gg/wiki/Resolving_Cycles
+5. Re-enable your addons
+6. Re-export your addon collection to NM
+
+This one is quite bad since it spreads. If you download a collection with bad groups, your collections will also have them unless you remove them yourself.
+
 # Plugin Conflicts
 By 'plugin conflicts' I mean any of your mods conflicting with GTS ones by overriding the same record in a plugin. Typically, this is resolved via plugin rules or groups. However, this has the same problem as files, rules cannot be created for plugins that are not in a collection. On top of that, rules or plugin groups can be quite unreliable, therefore the best way to resolve these conflicts is by forwarding select records in a custom patch.
 
@@ -45,11 +60,8 @@ If you wish to adjust settings in the MCM, you should use the MCM Recorder. GTS 
 
 Sometimes, while creating a recording, the Recorder will complain about an unknown option. This means the menu is generated with MCM Helper and you should adjust the mod's ini file instead.
 
-The MCM has a limit of 128 menus, but the limit can be increased with Menu Maid 2. However, Menu Maid 2 is not compatible with MCM Recorder. If you wish to use both, Menu Maid 2 has to be initially disabled and can only be enabled after all MCM recordings are ran.
+GTS includes MCM Unlocked which bypasses the default 128 MCM limit.
 
-There's also the MCM super SEEDED mod, which extends the limit and has an MCM Recorder patch.
-
-I currently do not know how the recently released SkyUI 6 affects any of this.
 # Modifying GTS Plugins
 Changing any GTS-specific plugins (such as GTS Patches - Quests.esp) is generally a very bad idea. Note that this refers to modifying or replacing the plugin file, not making a patch. This can cause all kinds of issues, silent corruption or untraceable CTDs if GTS updates the plugin.
 
